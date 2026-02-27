@@ -1,0 +1,91 @@
+[
+  HumanMessage(
+      content = 'What is the weather in Tokyo? List it and then triple it',
+      additional_kwargs = {}, response_metadata = {},
+      id = '1440b23d-11ae-4d8b-9001-196c4d2a42a5'),
+  AIMessage(content ='', additional_kwargs = {
+    'function_call' : {'name' : 'find_tokyo_weather', 'arguments' : '{}'},
+    '__gemini_function_call_thought_signatures__' : {
+      '412745d6-6859-49c0-b558-a947b5d11063' :
+          'CugEAb4+9vtn+Ga+zwKf7fN2Yl+C+mIjEPIaLqDV6eoX11zKakwKHrnv5hZWenmWDOAcZgpnUUNyD8REse9d9Wbsl7oN94Rf1r6jFMOJBzQ+x8BwYSPWJIiDmbF0y9yRWTViUdL1Zk+WJdIXLdrr/Dxq/X1ypiPs8+mywyR24TlSQ0su3F8ZRN6FdK9n/OI5mrfyjibXun6CcR7aexgMbBuGGg04qwCGhTeaOTeVOlWfRjP47kF6olMj8NjRZNxqASXM1rlreOPKGDY9qmlws78A/Kg5KmqDTzfGWpFJOxnZRHmBBi2oZevtoVBF3DUGKGbSiikNl/fAbuRPsGwbEYpago5CODAFMgn/Bc2TKkzzzwQVt0tHStGupn3ZK4wHLaKqXqbB8onLB5hGXKg1lCGS1sHE48uR84F2eBVCesrkF5GwdBE5A+QBiFmy3hjqNgkflMZng5BAwT/jp8flyR8mv7Bb+y+KksbHk60nE4yYIbldw45JQYGigIVVkk6xAync0fJocpZIN0PHuSjGFJyMoRb4pFLWAfBh+GINYOoAHBK5z9Sh4Dwjjt4zU5ViQqmoq1X7eOa7lZLIVF809hJXGJjCnnwHHkvMcxWKn3VA1wsoTj5gKF37rKtV04R7MEBKteYGhaWZKCZ8uMyv+N5/8re7qOrZlXAebqGdIGKCuDr32NDmLXGhP1Z5VVtl44aiJ0z2ab6Hsj15+ZY/aJG7f0Qn0F8KTnWQHm0lkXyo3Od6dhBUx98SdQTZk+9pAx6nWnekWj2ktAY4wKQep/TEl6ixeEWLBXRL/voZFm2NXhKFHnUoBcqo6A=='
+    }
+  },
+            response_metadata = {
+              'finish_reason' : 'STOP',
+              'model_name' : 'gemini-2.5-flash',
+              'safety_ratings' : [],
+              'model_provider' : 'google_genai'
+            },
+            id = 'lc_run--019c500e-d269-7820-88f8-d9f9e3617ef4-0',
+            tool_calls = [ {
+              'name' : 'find_tokyo_weather',
+              'args' : {},
+              'id' : '412745d6-6859-49c0-b558-a947b5d11063',
+              'type' : 'tool_call'
+            } ],
+            invalid_tool_calls = [], usage_metadata = {
+              'input_tokens' : 109,
+              'output_tokens' : 145,
+              'total_tokens' : 254,
+              'input_token_details' : {'cache_read' : 0},
+              'output_token_details' : {'reasoning' : 132}
+            }),
+  ToolMessage(content = 'The weather in Tokyo is 31 degrees Celsius and sunny',
+              name = 'find_tokyo_weather',
+              id = '9e00387a-9369-4ce5-822d-755a1863256c',
+              tool_call_id = '412745d6-6859-49c0-b558-a947b5d11063'),
+  AIMessage(content ='', additional_kwargs = {
+    'function_call' : {'name' : 'triple', 'arguments' : '{"number": 31}'},
+    '__gemini_function_call_thought_signatures__' : {
+      '9fa3261f-0221-47fa-942a-0f829d3889fb' :
+          'Cu8CAb4+9vv/t9ipq4Qe7hktUYiXe6WpZrUs3c55NaMNhurFIm/O6j0wdfvGS/wJ740cpaJjBbU8aN71odg9/FNnk8J+hj+Nx+jCCsYK4+GrI72SWV0RSVbA1OeAwFn1zItM1o9ubncJx4TD0qbNjXuPEiNmkBBl3uCR5uxFVOW64tWTI8nr0K/aZD9DfpuOt/xI5HG+7CdHcB2T3ua1C27lhFzXnTuJ1lS4WSMOuQcMsh+khNXCFdZW+Uz36X3jnySNz5UysDZipj974dAYAwAMDm7P2gcN/3SQhWjiMlXXgUzRUFIIpBIRd/Cuufd/n00g9jVwTYkOo3VPRGMGcvLhpyEA29nxz5jnzRwCSyD8H1HdfoTSuDI92njwj36ZGXw6gjccqhVJZwd7FrSjfYGvE6aZQeLMtfNDW9men66lt3EaXbeksPWomif0P/Zof2ajQOWOPSlIOI3gwitqkYuf3WRe+2NpZqTNFxQ2kCZ94w=='
+    }
+  },
+            response_metadata = {
+              'finish_reason' : 'STOP',
+              'model_name' : 'gemini-2.5-flash',
+              'safety_ratings' : [],
+              'model_provider' : 'google_genai'
+            },
+            id = 'lc_run--019c500e-d98c-7450-a70e-d5b5a21d3071-0',
+            tool_calls = [ {
+              'name' : 'triple',
+              'args' : {'number' : 31},
+              'id' : '9fa3261f-0221-47fa-942a-0f829d3889fb',
+              'type' : 'tool_call'
+            } ],
+            invalid_tool_calls = [], usage_metadata = {
+              'input_tokens' : 151,
+              'output_tokens' : 98,
+              'total_tokens' : 249,
+              'input_token_details' : {'cache_read' : 0},
+              'output_token_details' : {'reasoning' : 84}
+            }),
+  ToolMessage(content = '93.0', name = 'triple',
+              id = '60a16908-60ea-4022-96c2-c0924682642d',
+              tool_call_id = '9fa3261f-0221-47fa-942a-0f829d3889fb'),
+  AIMessage(
+      content = [ {
+        'type' : 'text',
+        'text' :
+            'The weather in Tokyo is 31 degrees Celsius and sunny. Tripling the numerical value (31) gives 93.',
+        'extras' : {
+          'signature' :
+              'CoMCAb4+9vswpiRZJsIULNb3LfiYuoQBQ5pok2+zZNSpcZzDeBVBv4DoA1QOViKq18bfSeDpo0+dXvYhXQouTvtat4Rr777YZbN69iZX3aJFQfE9zMosYnd3C3qM/TiOlJMmaLaYL+24bmBOmHKvePLWZAtyIs5kDG74MbIEffeVnyCbIdvENGY4vxYFMSaMdeyLb6GO6WbmgwaN0B5nlFjJNaa/mClxgOIc+BlQSJbuwNX1C0sBfjQ3+XjdBVGI6aZpPZfwqHNeHKHkeUCUNPv8QULjO4+sK0GEac5Ab5rdIxorVajkfuivBvwqpE7Ap1xwEkkag3gPwIREY6yEagKxZNCZFA=='
+        }
+      } ],
+      additional_kwargs = {}, response_metadata = {
+        'finish_reason' : 'STOP',
+        'model_name' : 'gemini-2.5-flash',
+        'safety_ratings' : [],
+        'model_provider' : 'google_genai'
+      },
+      id = 'lc_run--019c500e-df5a-75c1-a59e-1fdab1dd24ec-0', tool_calls = [],
+      invalid_tool_calls = [], usage_metadata = {
+        'input_tokens' : 179,
+        'output_tokens' : 83,
+        'total_tokens' : 262,
+        'input_token_details' : {'cache_read' : 0},
+        'output_token_details' : {'reasoning' : 56}
+      })
+]

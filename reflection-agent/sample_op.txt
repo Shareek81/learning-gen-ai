@@ -1,0 +1,60 @@
+[
+  HumanMessage(content = 'Write a tweet about the latest tech trends',
+               additional_kwargs = {}, response_metadata = {},
+               id = '65a3e7c5-9cb5-475c-8ed7-511d1620d3b6'),
+  AIMessage(
+      content =
+          "Whoa, the tech landscape is shifting FAST! 🚀 My radar is buzzing "
+          "with:\n\n1.  **Hyper-personalized AI:** Beyond generative, it's "
+          "about tailoring experiences to *you* at an unprecedented scale.\n2. "
+          " **Edge Computing's Ascent:** Bringing intelligence closer to the "
+          "data source for real-time insights & lower latency.\n3.  "
+          "**Sustainable Tech Solutions:** Innovation focused on impact, "
+          "efficiency, and a greener future.\n\nWhat trends are YOU most "
+          "excited/concerned about? Let's discuss! 👇\n\n#TechTrends #AI "
+          "#EdgeComputing #FutureTech #Innovation #DeepTech",
+      additional_kwargs = {}, response_metadata = {
+        'finish_reason' : 'STOP',
+        'model_name' : 'gemini-2.5-flash',
+        'safety_ratings' : [],
+        'model_provider' : 'google_genai'
+      },
+      id = 'lc_run--019c652d-212b-7582-ab94-ea27040174bf-0', tool_calls = [],
+      invalid_tool_calls = [], usage_metadata = {
+        'input_tokens' : 53,
+        'output_tokens' : 653,
+        'total_tokens' : 706,
+        'input_token_details' : {'cache_read' : 0},
+        'output_token_details' : {'reasoning' : 525}
+      }),
+  HumanMessage(content ='', additional_kwargs = {}, response_metadata = {},
+               id = '14be30a2-9141-45e0-a1fb-6da2245d4808'),
+  AIMessage(content ='', additional_kwargs = {}, response_metadata = {
+    'finish_reason' : 'STOP',
+    'model_name' : 'gemini-2.5-flash',
+    'safety_ratings' : [],
+    'model_provider' : 'google_genai'
+  },
+            id = 'lc_run--019c652d-34bc-7e21-9f53-3805ab553aa6-0',
+            tool_calls = [], invalid_tool_calls = [], usage_metadata = {
+              'input_tokens' : 182,
+              'output_tokens' : 0,
+              'total_tokens' : 182,
+              'input_token_details' : {'cache_read' : 0}
+            }),
+  HumanMessage(content ='', additional_kwargs = {}, response_metadata = {},
+               id = '68294b68-4ce7-4a3c-9dcb-28904dee44a5'),
+  AIMessage(content ='', additional_kwargs = {}, response_metadata = {
+    'finish_reason' : 'STOP',
+    'model_name' : 'gemini-2.5-flash',
+    'safety_ratings' : [],
+    'model_provider' : 'google_genai'
+  },
+            id = 'lc_run--019c652d-3b92-7c72-a740-9168e9ae5416-0',
+            tool_calls = [], invalid_tool_calls = [], usage_metadata = {
+              'input_tokens' : 183,
+              'output_tokens' : 0,
+              'total_tokens' : 183,
+              'input_token_details' : {'cache_read' : 0}
+            })
+]

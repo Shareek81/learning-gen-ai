@@ -1,0 +1,20 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+langchain-google-genai = "*"
+python-dotenv = "*"
+langchain = "*"
+pypdf = "*"
+langchain-openai = "*"
+langchain-community = "*"
+langchainhub = "*"
+faiss-cpu = "*"
+sentence-transformers = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.12"

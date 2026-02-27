@@ -1,0 +1,19 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+langchain = "==0.1.16"
+langchain-community = "*"
+langchain-core = "*"
+langchain-google-genai = "*"
+langsmith = "*"
+python-dotenv = "*"
+black = "*"
+langchainhub = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.12"
